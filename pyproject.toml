@@ -42,7 +42,7 @@ dev = [
     "django-structlog>=11.0.0",
     "django-tasks>=0.12.0",
     "urllib3>=2.8.0",
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
 ]
 
 [tool.hatch.build.targets.wheel]
