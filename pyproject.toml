@@ -18,7 +18,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-rq = ["django-rq (>=4.2.0)", "rq (>=3.0.0)"]
+rq = ["django-rq (>=4.2.0)", "rq (>=3.0.1)"]
 cloudwatch = ["boto3 (>=1.44.12)"]
 structlog = ["django-structlog (>=11.0.0)"]
 outgoing-http = ["django-structlog (>=11.0.0)", "urllib3 (>=2.8.0)"]
