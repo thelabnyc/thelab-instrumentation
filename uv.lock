@@ -1226,7 +1226,7 @@ requires-dist = [
     { name = "rq", marker = "extra == 'rq'", specifier = ">=3.1.0" },
     { name = "sentry-sdk", specifier = ">=3.1.0" },
     { name = "typing-extensions", specifier = ">=4.16.0" },
-    { name = "urllib3", marker = "extra == 'outgoing-http'", specifier = ">=2.8.0" },
+    { name = "urllib3", marker = "extra == 'outgoing-http'", specifier = ">=2.8.1" },
 ]
 provides-extras = ["rq", "cloudwatch", "structlog", "outgoing-http", "tasks"]
 
@@ -1243,7 +1243,7 @@ dev = [
     { name = "mypy", specifier = ">=2.4.1" },
     { name = "ruff", specifier = ">=0.17.7" },
     { name = "tox", specifier = ">=4.69.1" },
-    { name = "urllib3", specifier = ">=2.8.0" },
+    { name = "urllib3", specifier = ">=2.8.1" },
 ]
 
 [[package]]
