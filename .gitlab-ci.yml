@@ -7,7 +7,6 @@ stages:
   - release
 
 variables:
-  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
   UV_CACHE_DIR: "$CI_PROJECT_DIR/.cache/uv"
   UV_VERSION: 0.14.0
   BASE_LAYER: trixie-slim
@@ -23,12 +22,6 @@ variables:
 
 .dev_dependency_job: &dev_dependency_job
   image: "ghcr.io/astral-sh/uv:${UV_VERSION}-python${PYTHON_VERSION}-${BASE_LAYER}"
-  cache:
-    key: devdependencies-${PYTHON_VERSION}
-    paths:
-      - .cache/pip/
-      - .cache/poetry/
-      - .venv/
 
 include:
   - component: gitlab.com/thelabnyc/thelab-ci-components/review@0.12.0
